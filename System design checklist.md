@@ -84,11 +84,3 @@ You can skim this right before your interview and instantly recall the entire la
 * **CDN** → Cloudflare, Akamai
 * **Offline** → Local Storage, Service Workers
 * **A/B Testing** → Experimentation Frameworks
-
----
-
-If you'd like, I can also generate:
-✅ A **one-page printable cheat-sheet**,
-✅ A **mind-map version**,
-✅ A **categorized tiered list for daily revision**, or
-✅ A **super-compressed 10-item version** for ultra-fast recall.
